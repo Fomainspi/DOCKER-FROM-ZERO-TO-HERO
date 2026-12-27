@@ -52,6 +52,16 @@ Every day has its own lesson page with learning objectives, concepts, command-li
 | 29 | [Capstone Project: Containerize a Production-Ready Application](docs/day-29-capstone-project-containerize-a-production-ready-application/README.md) |
 | 30 | [Final Assessment, Troubleshooting Exam and Next Steps](docs/day-30-final-assessment-troubleshooting-exam-and-next-steps/README.md) |
 
+
+## Live teaching package (new)
+
+- [30-day live slide decks](slides/ALL-30-DAYS.md) — 12-slide lesson structure per day, with instructor prompts, terminal demonstrations, guided labs, independent challenges, troubleshooting, production practices, knowledge checks and homework.
+- [Instructor delivery guide](instructor/DELIVERY-GUIDE.md) — class timing, preparation checklist, teaching method, technical guardrails and assessment rubric.
+- [Student learning guide](student/STUDENT-LEARNING-GUIDE.md) — preparation, participation, submission standards, projects and lab safety.
+- [Assessment and capstone rubric](assessments/QUIZ-AND-CAPSTONE-RUBRIC.md) — practical skill evidence and final project scoring.
+
+**Live-class format:** approximately 2 hours 30 minutes per lesson. The slide source is Markdown and can be presented/exported with a Marp-compatible presentation tool.
+
 ## Major practical projects
 
 1. **Nginx static website:** Build and serve a custom website image.
