@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma · https://www.foma.life
 
-![Docker architecture](https://docs.docker.com/get-started/images/docker-architecture.webp)
+![Docker architecture](./images/docker-architecture.svg)
 
 ## Learning objectives
 Explain containerization, compare containers with VMs, identify Docker components, install Docker and run a first container.
@@ -74,7 +74,7 @@ docker rm web-demo
 
 `-d` means detached; `--name` assigns a readable name; `-p HOST:CONTAINER` publishes a host port to a container port. `exec` starts another process inside an existing container; it differs from `attach`.
 
-![Container lifecycle](https://docs.docker.com/get-started/images/docker-create.webp)
+![Container lifecycle](./images/container-lifecycle.svg)
 
 A container can be created, started, run, stopped and removed. Removing a container does not automatically remove its image or named volumes.
 
