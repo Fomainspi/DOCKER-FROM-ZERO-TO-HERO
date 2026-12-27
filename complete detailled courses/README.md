@@ -11,11 +11,6 @@ This folder contains the accelerated eight-day instructor-led course. The origin
 
 All course diagrams are stored locally in the `images/` subfolder so they render from this repository without relying on external image hosts.
 
-![Docker architecture](./images/docker-architecture.svg)
-
-All course diagrams are stored locally in the `images/` subfolder so they render from this repository without relying on external image hosts.
-
-![Docker architecture](https://docs.docker.com/get-started/images/docker-architecture.webp)
 
 ## Course index
 
