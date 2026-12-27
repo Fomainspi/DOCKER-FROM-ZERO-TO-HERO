@@ -1,142 +1,119 @@
-# 🐳 Docker From Zero to Hero — Complete Practical Course
+# Docker From Zero to Hero — Complete Practical Course
 
 > **From Zero to Hero. From Learning to Production.**
 
-A structured, hands-on Docker curriculum by the **Foundation of Mastering Automation (FOMA)**.
+A 30-day, hands-on Docker curriculum by the **Foundation of Mastering Automation (FOMA)**.
 
 - **Instructor:** William Foma
 - **Institution:** Foundation of Mastering Automation (FOMA)
 - **Website:** https://www.foma.life
-- **Duration:** 30 days
 - **Level:** Beginner → Intermediate → Advanced → Production
-- **Learning approach:** 30% theory, 70% practical labs
-- **Primary lab environment:** Ubuntu Linux (22.04 or a supported later LTS release)
-
----
+- **Primary lab:** Ubuntu Linux 22.04 or a supported later LTS release
+- **Approach:** Learn concepts, run commands, complete labs, troubleshoot and document evidence.
 
 ## Course outcomes
 
-By completing this course, learners will be able to:
+By completing the course, learners should be able to install and operate Docker; understand images, containers, networks and storage; build optimized images; run multi-container applications with Compose; apply security and scanning controls; publish images; automate CI/CD; monitor and troubleshoot workloads; and explain how Docker fits with Swarm and Kubernetes.
 
-- Explain containerization, Docker architecture, images and containers.
-- Install and configure Docker Engine and Docker Desktop.
-- Operate, inspect and troubleshoot containers.
-- Build maintainable, optimized Docker images with Dockerfiles.
-- Manage persistent data using volumes and bind mounts.
-- Design Docker networks and container communication.
-- Build multi-service environments with Docker Compose.
-- Containerize Nginx, Apache, databases, Java, Node.js, Python and React applications.
-- Apply container security and image-scanning practices.
-- Publish images to Docker Hub and Amazon ECR.
-- Integrate Docker into GitHub Actions and Jenkins pipelines.
-- Understand Docker Swarm, Kubernetes and production container operations.
+## Complete 30-day lesson index
 
-## How to use this repository
+Every day has its own lesson page with learning objectives, concepts, command-line exercises, a practical lab, real-world context, troubleshooting, a 10-question knowledge check, instructor answer guidance and homework.
 
-1. Read the roadmap below.
-2. Complete lessons in order.
-3. Run every command in your own lab environment.
-4. Record command output and screenshots in your lab notes.
-5. Complete the quiz and homework before moving on.
-6. Never put credentials, private keys or production secrets in source control.
-
-Each lesson includes objectives, theory, analogies, architecture, explained commands, a practical lab, expected results, troubleshooting, best practices, at least 10 assessment questions and homework.
-
-## 30-day roadmap
-
-| Day | Module | Lesson | Main practical outcome |
-|---:|---|---|---|
-| 01 | Fundamentals | Introduction to Docker and Containerization | Run Hello World and Nginx |
-| 02 | Fundamentals | Docker Architecture and Installation | Install and verify Docker |
-| 03 | Fundamentals | Essential Docker Commands and Docker Hub | Pull, inspect and manage images |
-| 04 | Containers | Container Lifecycle and Management | Operate containers |
-| 05 | Containers | Logs, Troubleshooting and Resource Management | Diagnose container issues |
-| 06 | Images | Images, Layers and Build Cache | Inspect image layers |
-| 07 | Images | Writing Professional Dockerfiles | Build a custom image |
-| 08 | Images | Multi-stage Builds and Optimization | Reduce image size |
-| 09 | Images | Tagging, Versioning and Registries | Tag and publish an image |
-| 10 | Storage | Volumes, Bind Mounts and tmpfs | Persist container data |
-| 11 | Storage | Backup, Restore and Database Persistence | Back up and restore data |
-| 12 | Networking | Docker Networking Fundamentals | Inspect Docker networks |
-| 13 | Networking | Bridge Networks, DNS and Communication | Connect containers |
-| 14 | Networking | Port Mapping and Network Troubleshooting | Diagnose connectivity |
-| 15 | Compose | Docker Compose Fundamentals | Define a multi-service app |
-| 16 | Compose | Multi-container Applications | Run an app and database |
-| 17 | Compose | Health Checks and Production Compose | Add health checks and safe configuration |
-| 18 | Applications | Nginx, Apache and Static Websites | Deploy a web server |
-| 19 | Applications | MySQL, PostgreSQL and Redis | Run data services |
-| 20 | Applications | Java Spring Boot and Node.js | Containerize backend services |
-| 21 | Applications | Python, React and Three-tier Apps | Build a full-stack environment |
-| 22 | Security | Docker Security Fundamentals | Apply container hardening |
-| 23 | Security | Trivy, Docker Bench and Secrets | Scan and remediate images |
-| 24 | CI/CD | Docker Hub and Amazon ECR | Publish versioned images |
-| 25 | CI/CD | Docker with GitHub Actions and Jenkins | Build an automated pipeline |
-| 26 | CI/CD | Automated Build, Test and Deployment | Deliver an image through CI/CD |
-| 27 | Production | Monitoring, Logging and Resource Management | Observe container health |
-| 28 | Orchestration | Docker Swarm Fundamentals | Deploy a Swarm service |
-| 29 | Production | Docker, Kubernetes and Deployment Strategies | Understand orchestration hand-off |
-| 30 | Capstone | Production Capstone and Final Assessment | Demonstrate a complete solution |
+| Day | Lesson |
+|---:|---|
+| 01 | [Introduction to Docker](docs/day-01-introduction-to-docker/README.md) |
+| 02 | [Docker Architecture and Installation](docs/day-02-docker-architecture-and-installation/README.md) |
+| 03 | [Images, Layers and Registries](docs/day-03-images-layers-and-registries/README.md) |
+| 04 | [Container Lifecycle and Management](docs/day-04-container-lifecycle-and-management/README.md) |
+| 05 | [Running Containers: Exec, Logs, Stats and Inspect](docs/day-05-running-containers-exec-logs-stats-and-inspect/README.md) |
+| 06 | [Docker Networking Fundamentals](docs/day-06-docker-networking-fundamentals/README.md) |
+| 07 | [Persistent Storage: Volumes, Bind Mounts and tmpfs](docs/day-07-persistent-storage-volumes-bind-mounts-and-tmpfs/README.md) |
+| 08 | [Building Images with Dockerfile](docs/day-08-building-images-with-dockerfile/README.md) |
+| 09 | [Dockerfile Best Practices and Image Optimization](docs/day-09-dockerfile-best-practices-and-image-optimization/README.md) |
+| 10 | [Environment Variables, Configuration and Secrets](docs/day-10-environment-variables-configuration-and-secrets/README.md) |
+| 11 | [Docker Compose Fundamentals](docs/day-11-docker-compose-fundamentals/README.md) |
+| 12 | [Multi-Container Applications with Compose](docs/day-12-multi-container-applications-with-compose/README.md) |
+| 13 | [Container Resource Limits and Runtime Controls](docs/day-13-container-resource-limits-and-runtime-controls/README.md) |
+| 14 | [Healthchecks and Container Resilience](docs/day-14-healthchecks-and-container-resilience/README.md) |
+| 15 | [Docker Security Fundamentals](docs/day-15-docker-security-fundamentals/README.md) |
+| 16 | [Image Scanning and Software Supply Chain](docs/day-16-image-scanning-and-software-supply-chain/README.md) |
+| 17 | [Docker Registry: Push, Pull and Private Images](docs/day-17-docker-registry-push-pull-and-private-images/README.md) |
+| 18 | [Docker Logging and Monitoring](docs/day-18-docker-logging-and-monitoring/README.md) |
+| 19 | [Docker Troubleshooting and Debugging](docs/day-19-docker-troubleshooting-and-debugging/README.md) |
+| 20 | [Docker on Linux, Windows and macOS](docs/day-20-docker-on-linux-windows-and-macos/README.md) |
+| 21 | [Docker Compose Production Patterns](docs/day-21-docker-compose-production-patterns/README.md) |
+| 22 | [Multi-Stage Builds and BuildKit](docs/day-22-multi-stage-builds-and-buildkit/README.md) |
+| 23 | [Docker Build and Deployment Automation with GitHub Actions](docs/day-23-docker-build-and-deployment-automation-with-github-actions/README.md) |
+| 24 | [Docker with Jenkins CI/CD](docs/day-24-docker-with-jenkins-ci-cd/README.md) |
+| 25 | [Docker and Kubernetes: How They Fit Together](docs/day-25-docker-and-kubernetes-how-they-fit-together/README.md) |
+| 26 | [Docker Swarm and Native Orchestration Concepts](docs/day-26-docker-swarm-and-native-orchestration-concepts/README.md) |
+| 27 | [Production Deployment, Reverse Proxy and TLS](docs/day-27-production-deployment-reverse-proxy-and-tls/README.md) |
+| 28 | [Docker Backup, Restore and Disaster Recovery](docs/day-28-docker-backup-restore-and-disaster-recovery/README.md) |
+| 29 | [Capstone Project: Containerize a Production-Ready Application](docs/day-29-capstone-project-containerize-a-production-ready-application/README.md) |
+| 30 | [Final Assessment, Troubleshooting Exam and Next Steps](docs/day-30-final-assessment-troubleshooting-exam-and-next-steps/README.md) |
 
 ## Major practical projects
 
-1. **Nginx static website:** Serve a custom website from a container.
-2. **Java + MySQL:** Containerize a Spring Boot service and connect it to MySQL.
-3. **Three-tier application:** React frontend, Node.js API and PostgreSQL database using Compose.
-4. **Secure production image:** Use multi-stage builds, a non-root user, a .dockerignore file and Trivy scanning.
-5. **CI/CD pipeline:** Build, test, tag and publish an image using GitHub Actions and Docker Hub or Amazon ECR.
+1. **Nginx static website:** Build and serve a custom website image.
+2. **Java + database:** Containerize a Spring Boot service and connect it to a database.
+3. **Three-tier application:** Frontend, backend API and database using Compose.
+4. **Secure production image:** Multi-stage build, non-root execution, .dockerignore and vulnerability scanning.
+5. **CI/CD pipeline:** Build, test, tag and publish an image using GitHub Actions or Jenkins.
 
-Every project includes architecture, source code, Dockerfile, Compose configuration where appropriate, environment examples, execution commands, expected results, troubleshooting and production considerations.
+## Final capstone
 
-## Final capstone requirements
+Build and document a production-oriented application that demonstrates:
+- A frontend, backend API and database.
+- Dockerfiles and Compose configuration.
+- Private networks and persistent volumes.
+- Healthchecks and dependency readiness.
+- Non-root execution and resource limits.
+- Image scanning and software supply-chain awareness.
+- CI/CD automation and immutable image versioning.
+- Logs, monitoring, backup/restore and rollback documentation.
 
-Build and document a production-oriented application with:
+## How to study
 
-- Frontend, backend API and database.
-- Docker Compose, custom networks and persistent volumes.
-- Health checks and dependency readiness.
-- Secure Dockerfiles and non-root execution.
-- Image vulnerability scanning.
-- CI/CD automation.
-- Logging and monitoring.
-- Deployment and rollback documentation.
-
-Learners must present the architecture, demonstrate the application and explain their implementation decisions.
+1. Complete lessons in order and run commands in your own disposable lab.
+2. Read each command's output; do not blindly copy commands.
+3. Keep credentials, tokens, certificates and private keys out of Git.
+4. Record sanitized terminal output, screenshots and configuration files.
+5. Complete the quiz and homework before moving on.
+6. Never run destructive cleanup commands until you understand what data they remove.
 
 ## Repository structure
 
-    .
-    ├── README.md
-    ├── docs/
-    │   ├── day-01-introduction-to-docker/
-    │   │   └── README.md
-    │   └── day-02-docker-architecture-and-installation/
-    ├── labs/
-    ├── projects/
-    ├── assessments/
-    └── resources/
-        ├── diagrams/
-        ├── cheatsheets/
-        └── troubleshooting/
-
-## Day 1 lesson
-
-[Open Day 1 — Introduction to Docker and Containerization](docs/day-01-introduction-to-docker/README.md)
+```text
+.
+├── README.md
+├── docs/
+│   ├── day-01-.../
+│   ├── day-02-.../
+│   └── ... day-30-.../
+├── labs/
+├── projects/
+├── assessments/
+└── resources/
+    ├── diagrams/
+    ├── cheatsheets/
+    └── troubleshooting/
+```
 
 ## Lab conventions
 
-- Commands are written for Bash on Ubuntu unless explicitly stated.
-- Use sudo docker until Docker group access is deliberately configured.
-- Replace placeholders such as CONTAINER_ID with actual values.
-- Do not expose secrets in terminal screenshots or Git commits.
-- Verify successful commands using output, container status or an application request.
+- Commands target Bash on Ubuntu unless explicitly stated.
+- Use `sudo docker` until Docker group access is deliberately configured.
+- Replace placeholders with values from your own environment.
+- Verify commands using container state, logs, inspect output or application requests.
+- Clean up only resources created for the exercise; preserve data needed for later labs.
 
-## Official learning references
+## Official references
 
 - [Docker documentation](https://docs.docker.com/)
 - [Docker Engine installation](https://docs.docker.com/engine/install/)
 - [Docker Hub](https://hub.docker.com/)
-- [Docker Compose documentation](https://docs.docker.com/compose/)
-- [Trivy documentation](https://trivy.dev/)
+- [Docker Compose](https://docs.docker.com/compose/)
+- [Trivy](https://trivy.dev/)
 
 ---
 
