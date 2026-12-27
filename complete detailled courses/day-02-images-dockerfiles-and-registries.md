@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Docker image layers](https://docs.docker.com/get-started/images/docker-filesystems.webp)
+![Docker image layers](./images/image-layers.svg)
 
 ## Learning objectives
 Explain image layers and tags, write Dockerfiles, build reproducible images, optimize build context and publish an image.
