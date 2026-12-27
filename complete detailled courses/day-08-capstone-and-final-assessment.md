@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Three-tier application architecture](https://docs.docker.com/compose/images/compose-application-model.png)
+![Three-tier application architecture](./images/capstone-architecture.svg)
 
 ## Learning objectives
 Demonstrate end-to-end Docker skills by building, securing, publishing and deploying an application and explaining design decisions and operational risks.
