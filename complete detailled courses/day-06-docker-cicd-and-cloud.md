@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![GitHub Actions](https://docs.github.com/assets/cb-20363/images/help/actions/overview-actions-simple.png)
+![GitHub Actions](./images/cicd-security.svg)
 
 ## Learning objectives
 Automate reproducible image delivery, protect credentials, add security checks and explain how images move into AWS container services.
@@ -71,7 +71,7 @@ Pipeline stages: checkout, test, build, scan, publish and deploy. Store credenti
 
 ## 6. AWS container ecosystem
 
-![AWS container services](https://docs.aws.amazon.com/images/whitepapers/latest/overview-deployment-options/images/container-deployment-options.png)
+![AWS container services](./images/aws-containers.svg)
 
 - **Amazon ECR:** managed image registry.
 - **Amazon ECS:** AWS container orchestrator; runs tasks on Fargate or EC2.
