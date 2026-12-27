@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Docker security](https://docs.docker.com/engine/security/images/privileged.png)
+![Docker security](./images/container-security.svg)
 
 ## Learning objectives
 Apply container hardening, scan images, read runtime diagnostics, constrain resources and troubleshoot using evidence.
