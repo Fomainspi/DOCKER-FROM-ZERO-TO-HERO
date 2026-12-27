@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Docker mount types](https://docs.docker.com/engine/storage/images/types-of-mounts.png)
+![Docker mount types](./images/storage-networking.svg)
 
 ## Learning objectives
 Choose persistent storage, mount host files safely, explain Docker network drivers and connect containers without exposing databases publicly.
@@ -59,7 +59,7 @@ docker run --rm -v db-data:/data:ro -v "$PWD/backups:/backup" \
 
 ## 5. Docker networking
 
-![Docker bridge network](https://docs.docker.com/engine/network/tutorials/bridge/images/bridge_network.svg)
+![Docker bridge network](./images/storage-networking.svg)
 
 - **Bridge:** common single-host networking. User-defined bridges provide container-name DNS.
 - **Host:** uses host networking namespace on supported platforms; ordinary port publishing is not used.
