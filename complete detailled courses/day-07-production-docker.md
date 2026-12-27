@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Nginx reverse proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/images/reverse-proxy.png)
+![Nginx reverse proxy](./images/reverse-proxy.svg)
 
 ## Learning objectives
 Design a production-oriented container deployment, configure a reverse proxy, explain TLS and rollout strategies, and create an operational runbook.
