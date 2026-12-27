@@ -2,7 +2,7 @@
 
 **FOMA | Docker From Zero to Hero** · Instructor: William Foma
 
-![Compose application model](https://docs.docker.com/compose/images/compose-application-model.png)
+![Compose application model](./images/compose-architecture.svg)
 
 ## Learning objectives
 Describe a multi-container application in Compose YAML, start and inspect services, persist database data and reason about readiness.
