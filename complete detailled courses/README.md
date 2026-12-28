@@ -1,19 +1,19 @@
 # FOMA — DOCKER FROM ZERO TO HERO
 
-## Complete Detailed Courses (8-Day Intensive Program)
+## Complete Detailed Courses
 
 **Instructor:** William Foma  
 **Foundation of Mastering Automation:** https://www.foma.life
 
-This folder contains the accelerated eight-day instructor-led course. The original 30-day materials elsewhere in this repository are retained.
+This folder contains the detailed instructor-led Docker lessons. The introductory class is provided as a foundation before the focused course modules.
 
 ![Docker architecture](./images/docker-architecture.svg)
 
 All course diagrams are stored locally in the `images/` subfolder so they render from this repository without relying on external image hosts.
 
-
 ## Course index
 
+0. [Day 0 — Introduction to Docker and Containerization](./day-00-docker-introduction-and-fundamentals.md)
 1. [Day 1 — Docker Fundamentals, Architecture and Installation](./day-01-docker-fundamentals.md)
 2. [Day 2 — Docker Images, Dockerfiles, Builds and Registries](./day-02-images-dockerfiles-and-registries.md)
 3. [Day 3 — Docker Storage, Volumes, Bind Mounts and Networking](./day-03-storage-and-networking.md)
@@ -53,7 +53,7 @@ Plan extra independent practice; this is an intensive program.
 
 ## Every lesson includes
 
-Learning objectives, detailed explanations, diagrams, commands, practical exercises, verification steps, troubleshooting, knowledge checks, homework and instructor assessment guidance.
+Learning objectives, detailed explanations, commands, practical exercises, verification steps, troubleshooting, knowledge checks, homework and instructor assessment guidance.
 
 ## Official references
 
